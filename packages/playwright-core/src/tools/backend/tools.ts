@@ -21,6 +21,7 @@ import console from './console';
 import cookies from './cookies';
 import devtools from './devtools';
 import dialogs from './dialogs';
+import elementState from './elementState';
 import emulation from './emulation';
 import evaluate from './evaluate';
 import files from './files';
@@ -55,6 +56,7 @@ export const browserTools: Tool<any>[] = [
   ...cookies,
   ...devtools,
   ...dialogs,
+  ...elementState,
   ...emulation,
   ...evaluate,
   ...files,
